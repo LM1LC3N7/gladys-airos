@@ -119,4 +119,4 @@ One device per station of an access point, the station kick, the firmware
 update, airOS 6, the AirCube and the UniFi devices: say on the forum if you
 need one.
 
-Ubiquiti and airOS and its logo are trademarks of Ubiquiti, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ubiquiti, Inc..
+Ubiquiti and airOS and its logo are trademarks of Ubiquiti, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ubiquiti, Inc.
