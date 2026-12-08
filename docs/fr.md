@@ -129,3 +129,5 @@ marqueur de 8 bits ci-dessus et une empreinte salée de la MAC de la radio
 Un appareil par station d'un point d'accès, la déconnexion d'une station, la
 mise à jour du firmware, airOS 6, l'AirCube et les appareils UniFi : dites-le
 sur le forum si vous en avez besoin.
+
+Ubiquiti and airOS et son logo sont des marques de Ubiquiti, Inc.. Cette intégration est non officielle, sans lien avec Ubiquiti, Inc. ni approuvée par Ubiquiti, Inc..

@@ -45,3 +45,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+Ubiquiti and airOS and its logo are trademarks of Ubiquiti, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ubiquiti, Inc..

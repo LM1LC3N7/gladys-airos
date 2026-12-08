@@ -56,6 +56,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: not found; no Ubiquiti or airOS logo image in the header of https://ui.com (only the UniFi mark), no brand rule in https://www.ui.com/legal/termsofservice/; trademark notice added
 - **Version 0.1.0 set by hand** (package.json, package-lock.json, manifest,
   `docker_image` tag) before the first release; the first release patch gives
   0.1.1. Versions belong to the Release workflow from then on.

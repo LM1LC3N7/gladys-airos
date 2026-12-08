@@ -33,3 +33,5 @@ npm run format:check
 ```
 
 License: Apache-2.0 ([LICENSE](LICENSE)).
+
+Ubiquiti and airOS and its logo are trademarks of Ubiquiti, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ubiquiti, Inc..
